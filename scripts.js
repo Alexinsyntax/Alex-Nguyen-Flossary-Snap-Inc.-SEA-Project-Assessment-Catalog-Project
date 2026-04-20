@@ -35,6 +35,7 @@ let titles = [
   "Fresh Prince of Bel Air",
   "Curb Your Enthusiasm",
   "East Los High",
+  "Example"
 ];
 // Your final submission should have much more data than this, and
 // you should use more than just an array of strings to store it all.
