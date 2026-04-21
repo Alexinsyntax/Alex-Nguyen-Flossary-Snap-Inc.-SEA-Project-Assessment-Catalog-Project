@@ -290,3 +290,16 @@ displayStats(allData);
 document.getElementById('typeFilter').addEventListener('change', update);
 document.getElementById('brushedFilter').addEventListener('change', update);
 document.getElementById('searchBox').addEventListener('input', update);
+
+// interactive chart
+
+function drawChart(data) {
+  const canvas = document.getElementById('myChart');
+  const ctx = canvas.getContext('2d');
+
+  canvas.width = 800;
+  canvas.height = 600;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+})
