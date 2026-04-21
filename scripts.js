@@ -190,31 +190,21 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
      ultrasonic, 0.95, 1, 2, no, yes`;
 
     function parseCSV(text) {
-      const [headerLine, ...rows] = text.trim().split('\n');
-      const headers = headerLine.split(',');
-      return rows.map(row => {
-        const values = row.split(',');
-        return Object.fromEntries(headers.map((h, i ) => [h.trim(), values[i].trim()]));
-      });
+      const [headerLine, ...rows] = text.trim().split(/\r?\n/);
+      const headers = headerLine.split(',').map(h => h.trim());
+      return rows
+        .filter(row => row.trim() !== '')
+        .map(row ==> {
+          const values = row.split(',').map(v => v.trim());
+          return Object.fromEntries(headers.map((h, i) => [h, values[i]]));
+        });
     }
 
-     // display operations
+     // display table
 
      function displayTable(data) {
       if (data.length === 0) {
         document.getElementById('tableContainer').innerHTML = '<p>No results found.</p>';
         return;
       }
-      const headers = Object.keys(data[0]);
-      const headerRow = headers.map(h => `<th>${h}</th>`).join('');
-      const rows = data.map(row =>
-        `<tr>${headers.map(h => `<td>${row[h]}</td>`).join('')}</tr>`
-      ).join('');
 
-      document.getElementById('tableContainer').innerHTML = `
-        <table>
-          <thead><tr>${headerRow}</tr></thead>
-          <tbody>${rows}</tbody>
-        </table>
-        `;
-     }
