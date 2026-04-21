@@ -104,4 +104,4 @@ fetch('toothbrush_types.csv')
     console.log(data); 
   });
 
-  function displayTable()
+  
