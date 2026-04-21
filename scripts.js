@@ -232,5 +232,12 @@ document.getElementById('tableContainer').innerHTML = `
 `;
 }
 
+function displayStats(data) {
+  if (data.length === 0) {
+    document.getElementById('statsContainer').innerHTML = '';
+    return;
+  }
+
+}
 const allData = parseCSV(csvText);
 displayTable(allData);
