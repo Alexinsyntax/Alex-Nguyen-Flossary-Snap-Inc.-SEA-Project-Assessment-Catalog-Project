@@ -113,5 +113,12 @@ function displayTable(data) {
   ).join('');
 }
 
+document.getElementById('tableContainer').innerHTML = `
+  <table>
+    <thead><tr>${headerRow}</tr></thead>
+    <tbody>${rows}</tbody>
+  </table>
+  `;
+
 
   
