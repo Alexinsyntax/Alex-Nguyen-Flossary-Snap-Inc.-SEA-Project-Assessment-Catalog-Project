@@ -208,3 +208,7 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
         return;
       }
 
+      const headers = ['toothbrush_type', 'plaque_index', 'frequency', 'percentage', 'before_brush', 'after_brush'];
+      const labels = ['Toothbrush Type', 'Plaque Index', "Frequency', 'Percentage', 'Before Brush', 'After Brush'];
+      
+        
