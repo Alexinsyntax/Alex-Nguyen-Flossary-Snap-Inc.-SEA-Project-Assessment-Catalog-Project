@@ -361,15 +361,9 @@ types.forEach((type, i) => {
   ctx.font = '13px sans-serif'
   ctx.fillText(type, x + barW / 2, padTop + chartH + 24);
 });
-  // axises
+// axises
 
-  ctx.strokeStyle = '#ccc';
-  ctx.lineWidth = 1;
-  ctx.beginPath();
-  ctx.moveTo(padLeft, padTop);
-  ctx.lineTo(padLeft + padTop + chartH); 
-  ctx.lineTo(padLeft + chartW, padTop, chartH);
-  ctx.stroke();
+g
 
   // y-axis title
   ctx.save();
