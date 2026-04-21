@@ -75,3 +75,16 @@ toothbrush_type, plaque_index, frequency, percentage, before_brush, after_brush
      ultrasonic, 2.83, 6, 12, yes, no
      ultrasonic, 2.87, 1, 2, yes, no
      ultrasonic, 2.92, 1, 2, yes, no
+     ultrasonic, 0.41, 2, 4, no, yes
+     ultrasonic, 0.5, 5, 10, no, yes
+     ultrasonic, 0.54, 2, 4, no, yes
+     ultrasonic, 0.58, 5, 10, no, yes
+     ultrasonic, 0.62, 9, 18, no, yes
+     ultrasonic, 0.66, 3, 6, no, yes
+     ultrasonic, 0.7, 2, 4, no, yes
+     ultrasonic, 0.75, 6, 12, no, yes
+     ultrasonic, 0.79, 10, 20, no, yes
+     ultrasonic, 0.83, 3, 6, no, yes
+     ultrasonic, 0.87, 1, 2, no, yes
+     ultrasonic, 0.91, 1, 2, no, yes
+     ultrasonic, 0.95, 1, 2, no, yes
