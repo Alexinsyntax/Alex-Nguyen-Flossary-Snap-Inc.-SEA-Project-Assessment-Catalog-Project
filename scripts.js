@@ -218,8 +218,8 @@ function displayTable(data) {
       <td>${row.plaque_index}</td>
       <td>${row.frequency}</td>
       <td>${row.percentage}%</td>
-      <td class="${row.before_brush == 'yes' ? 'yes' : 'no'}>${row.before_brush}</td>
-      <td class=${row.after_brush == 'yes' ? 'yes' : 'no'}">${row.after_brush}</td>
+      <td class="${row.before_brush == 'yes' ? 'yes' : 'no'}">${row.before_brush}</td>
+      <td class="${row.after_brush == 'yes' ? 'yes' : 'no'}">${row.after_brush}</td>
     <tr>
 `).join('');
 
