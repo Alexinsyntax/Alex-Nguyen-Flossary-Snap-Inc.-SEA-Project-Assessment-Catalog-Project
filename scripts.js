@@ -263,6 +263,13 @@ document.getElementById('statsContainer').innerHTML = `
 
 `;
 
+function getFiltered() {
+  const type = document.getElementById('typeFiler').value;
+  const brushed = document.getElementById('brushedFilter').value;
+  const query = document.getElementById('searchBox').value.toLower.Case();
+
+  
+}
 }
 const allData = parseCSV(csvText);
 displayTable(allData);
