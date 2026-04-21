@@ -262,15 +262,21 @@ document.getElementById('statsContainer').innerHTML = `
   </div>
 
 `;
+}
 
 function getFiltered() {
   const type = document.getElementById('typeFiler').value;
   const brushed = document.getElementById('brushedFilter').value;
   const query = document.getElementById('searchBox').value.toLower.Case();
 
-  
+  return allData.filter(row => {
+    const matchType    = !type    || row.toothbrush_type === type;
+    const matchBrushed = !brushed || row.before_brush    === brushed;
+    const matchSearch  = !query   || Object.values(row).some(v => v.toLowerCase().includes(query));
+  return matchType && matchBrushed && matchSearch;
+  });
 }
-}
+
 const allData = parseCSV(csvText);
 displayTable(allData);
 displayStats(allData);
