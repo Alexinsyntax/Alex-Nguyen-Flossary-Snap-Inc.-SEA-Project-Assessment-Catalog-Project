@@ -1,2 +1,9 @@
 toothbrush_type, plaque_index, frequency, percentage, before_brush, after_brush
+     manual, 2.25, 1, 2, yes, no
+     manual, 2.29, 3, 6, yes, no
+     manual, 2.33, 1, 2, yes, no
+     manual, 2.37, 4, 8, yes, no
+     manual, 2.41, 2, 4, yes, no
+     manual, 2.45, 5, 10, yes, no
+     manual, 2.5, 5, 10, yes, no
      
