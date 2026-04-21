@@ -373,8 +373,8 @@ types.forEach((type, i) => {
 // axises
 
 // add this after the bars forEach
-ctx.strokeStyle = '#ccc';
-ctx.lineWidth   = 1;
+ctx.strokeStyle = '#a8cce8';
+ctx.lineWidth   = 1.5;
 ctx.beginPath();
 ctx.moveTo(padLeft, padTop);
 ctx.lineTo(padLeft, padTop + chartH);
@@ -385,16 +385,16 @@ ctx.stroke();
   ctx.save();
   ctx.translate(16, padTop + chartH / 2); 
   ctx.rotate(-Math.PI /2);
-  ctx.fillStyle = '#888';
-  ctx.font = '12px sans-serif';
+  ctx.fillStyle = '#7aaac8';
+  ctx.font = '12px Verdana, sans-serif';
   ctx.textAlign = 'center';
   ctx.fillText('Avg Plaque Index', 0, 0);
   ctx.restore();
 
 //chart title
 
-ctx.fillStyle = '#333';
-ctx.font = '15px sans-serif';
+ctx.fillStyle = '#1a5a9a';
+ctx.font = '12px Verdana, sans-serif';
 ctx.textAlign = 'center';
 ctx.fillText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20);
 
