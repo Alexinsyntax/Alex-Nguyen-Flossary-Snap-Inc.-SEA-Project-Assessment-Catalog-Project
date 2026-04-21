@@ -265,9 +265,9 @@ document.getElementById('statsContainer').innerHTML = `
 }
 
 function getFiltered() {
-  const type = document.getElementById('typeFiler').value;
+  const type = document.getElementById('typeFilter').value;
   const brushed = document.getElementById('brushedFilter').value;
-  const query = document.getElementById('searchBox').value.toLower.Case();
+  const query = document.getElementById('searchBox').value.toLowerCase();
 
   return allData.filter(row => {
     const matchType    = !type    || row.toothbrush_type === type;
