@@ -173,6 +173,15 @@ function parseCSV(text) {
     });
 }
 
+// my cards based on Snap Inc. example
+
+function showCards(data) {
+  const cardContainer = document.getElementById('card-container');
+  cardContainer.innerHTML = '';
+  const templateCard = document.querySelector('.card');
+
+}
+
      // display table
 
 function displayTable(data) {
