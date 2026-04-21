@@ -212,7 +212,7 @@ function showCards(data) {
 
 function displayTable(data) {
   if (data.length === 0) {
-    document.getElementById('tableContainer').innerHTML = '<p>No results found.</p>';
+    document.getElementById('tableContainer').innerHTML = '<p style= "padding:16px;color:#7aaac8;">No results found.</p>';
     return;
   }
 
