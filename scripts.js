@@ -277,6 +277,12 @@ function getFiltered() {
   });
 }
 
+function update() {
+  const filtered = getFiltered();
+  displayTable(filtered);
+  displayStats(filtered);
+}
+
 const allData = parseCSV(csvText);
 displayTable(allData);
 displayStats(allData);
