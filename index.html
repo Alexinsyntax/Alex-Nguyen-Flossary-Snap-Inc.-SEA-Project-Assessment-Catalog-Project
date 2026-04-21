@@ -28,12 +28,25 @@
       <button onclick="removeLastCard()">Remove A Card!</button>
     </div>
 
-    <div id="statsContainer"></div>
+    
+  <div id="statsContainer"></div>
 
+  <div id="controls">
     <input type="text" id="searchBox" placeholder="Search...">
-    <select id="categoryFilter"><option value="">All</option></select>
+    <select id="typeFilter">
+      <option value="">All types</option>
+      <option value="manual">Manual</option>
+      <option value="electric">Electric</option>
+      <option value="ultrasonic">Ultrasonic</option>
+    </select>
+    <select id="brushedFilter">
+      <option value="">Before & after</option>
+      <option value="yes">Before brush (yes)</option>
+      <option value="no">After brush (no)</option>
+    </select>
+  </div>
 
-    <div id="tableContainer"></div>
+  <div id="tableContainer"></div>
 
     <script src=scripts.js></script>
   </body>
