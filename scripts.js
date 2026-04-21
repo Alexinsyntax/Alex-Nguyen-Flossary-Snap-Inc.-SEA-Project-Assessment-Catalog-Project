@@ -186,7 +186,7 @@ function showCards(data) {
 
     card.querySelector('h2').textContent = row.toothbrush_type;
 
-    const badge = card.querySelector('card-badge');
+    const badge = card.querySelector('.card-badge');
     if (row.before_brush === 'yes') {
       badge.textContent = 'Before Brush';
       badge.className = 'card-badge badge-before';
