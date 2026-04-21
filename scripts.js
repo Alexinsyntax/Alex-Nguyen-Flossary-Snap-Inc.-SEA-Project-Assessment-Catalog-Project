@@ -210,4 +210,24 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
 
       const headers = ['toothbrush_type', 'plaque_index', 'frequency', 'percentage', 'before_brush', 'after_brush'];
       const labels = ['Toothbrush Type', 'Plaque Index', 'Frequency', 'Percentage', 'Before Brush', 'After Brush'];
+
+      const headerRow = labels.map(l => `<th>${l}</th>`).join('');
+      const rows = data.map(row => `
+        <tr>
+          <td>${row.toothbrush_type}</td>
+          <td>${row.plaque.index}}</td>
+          <td>${row.frequency}</td>
+          <td>${row.percentage}%</td>
+          <td class="${row.before_brush == 'yes' ? 'yes' : 'no'}>${row.before_brush}</td>
+          <td class=${row.after_brush == 'yes' ? 'yes' : 'no'}">${row.after_brush}</td>
+        <tr>
+    `).join('');
+
+    document.getElementById('tableContainer').innerHTML = `
+      <p id="rowCount">${data.length} rows</p>
+      <table>
+        <thead><tr>${headerRow}</tr></thead>
+        <tbody>${rows}</tbody>
+    </table>
+    `;
     }
