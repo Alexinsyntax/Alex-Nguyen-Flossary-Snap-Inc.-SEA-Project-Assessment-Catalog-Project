@@ -333,5 +333,11 @@ const ticks = 6;
 for (let i = 0; i <= ticks; i++) {
   const val = (maxVal / ticks) * i;
   const y = padTop + chartH - (val / maxVal) * chartH;
+  ctx.beginPath();
+  ctx.moveTo(padLeft, y);
+  ctx.lineTo(padLeft + chartW, y);
+  ctx.stroke();
+  ctx.fillText(val.toFixed(1), padLeft - 8, y + 4)
 }
+
 })
