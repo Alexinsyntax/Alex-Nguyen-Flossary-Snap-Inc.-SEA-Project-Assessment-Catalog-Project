@@ -265,9 +265,9 @@ document.getElementById('statsContainer').innerHTML = `
 }
 
 function getFiltered() {
-  const type = document.getElementById('typeFilter').value;
-  const brushed = document.getElementById('brushedFilter').value;
-  const query = document.getElementById('searchBox').value.toLowerCase();
+  const type = document.getElementById('typeFilter').value.trim;
+  const brushed = document.getElementById('brushedFilter').value.trim;
+  const query = document.getElementById('searchBox').value.toLowerCase.trim();
 
   return allData.filter(row => {
     const matchType    = !type    || row.toothbrush_type === type;
@@ -395,4 +395,3 @@ drawChart(allData);
 document.getElementById('typeFilter').addEventListener('change', update);
 document.getElementById('brushedFilter').addEventListener('change', update);
 document.getElementById('searchBox').addEventListener('input', update);
-
