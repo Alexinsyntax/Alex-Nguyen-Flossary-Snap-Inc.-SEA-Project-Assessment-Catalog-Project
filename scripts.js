@@ -283,13 +283,6 @@ function getFiltered() {
   });
 }
 
-function update() {
-  const filtered = getFiltered();
-  displayTable(filtered);
-  displayStats(filtered);
-  drawChart(filtered);
-}
-
 
 // interactive chart
 
@@ -400,8 +393,16 @@ ctx.fillText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20);
 
 }
 
+function update() {
+  const filtered = getFiltered();
+  showCards(filtered);
+  displayTable(filtered);
+  displayStats(filtered);
+  drawChart(filtered);
+}
 
 const allData = parseCSV(csvText);
+showCards(allData);
 displayTable(allData);
 displayStats(allData);
 drawChart(allData);
