@@ -194,6 +194,15 @@ function showCards(data) {
       badge.textContent = 'After Brush';
       badge.className = 'card-badge badge-after';
     }
+
+    const items = card.querySelectorAll('li');
+    items[0].textContent = 'Plaque Index: ' + row.plaque_index;
+    items[1].textContent = 'Frequency: ' + row.frequency;
+    items[2].textContent = 'Percentage: ' + row.percentage + '%';
+    items[3].textContent = 'Before Brush: ' + row.before_brush;
+    items[4].textContent = 'After Brush: ' + row.after_brush;
+    
+    cardContainer.appendChild(card);
   });
 
   
