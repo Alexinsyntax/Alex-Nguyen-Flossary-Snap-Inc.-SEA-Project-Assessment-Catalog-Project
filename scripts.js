@@ -1,4 +1,4 @@
-/**
+/*
  * Data Catalog Project Starter Code - SEA Stage 2
  *
  * This file is where you should be doing most of your work. You should
