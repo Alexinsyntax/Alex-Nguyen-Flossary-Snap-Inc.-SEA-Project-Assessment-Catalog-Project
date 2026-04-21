@@ -374,7 +374,14 @@ types.forEach((type, i) => {
   ctx.stroke();
 
   // y-acis title
-  
+  ctx.save();
+  ctx.translate(16, padTop + chartH / 2); 
+  ctx.rotate(-Math.PI /2);
+  ctx.fillStyle = '#888';
+  ctx.font = '12px sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('Avg Plaque Index', 0, 0);
+  ctx.restore();
 
 
 })
