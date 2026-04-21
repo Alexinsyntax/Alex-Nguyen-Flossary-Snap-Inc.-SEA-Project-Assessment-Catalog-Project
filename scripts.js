@@ -180,6 +180,13 @@ function showCards(data) {
   cardContainer.innerHTML = '';
   const templateCard = document.querySelector('.card');
 
+  data.forEach(row => {
+    const card = templateCard.cloneNode(true);
+    card.style.display = 'block';
+
+    card.querySelector('h2').textContent = row.toothbrush_type;
+
+  })
 }
 
      // display table
