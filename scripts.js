@@ -306,7 +306,7 @@ function drawChart(data) {
 
   types.forEach((type, i) => {
     if (avgs[i] === null) return;
-    
+
   })
   //chart dimension
 
@@ -366,7 +366,7 @@ types.forEach((type, i) => {
   ctx.strokeStyle = '#ccc';
   ctx.lineWidth = 1;
   ctx.beginPath();
-  ctx.moveTo(padLeft, padTop)
+  ctx.moveTo(padLeft, padTop);
   ctx.lineTo(padLeft + padTop + chartH); 
   ctx.lineTo(padLeft + chartW, padTop, chartH);
   ctx.stroke();
