@@ -97,6 +97,9 @@ function removeLastCard() {
   showCards(); // Call showCards again to refresh
 }
 
-function parseCSV(text) {
-
-}
+fetch('toothbrush_types.csv')
+  .then(response => response.text())
+  .then(text => {
+    const data = parseCSV(text);
+    console.log(data); 
+  });
