@@ -27,3 +27,20 @@ toothbrush_type, plaque_index, frequency, percentage, before_brush, after_brush
      manual, 0.91, 1, 2, no, yes
      manual, 0.95, 5, 10, no, yes
      manual, 1, 6, 12, no, yes
+     electric, 2.2, 1, 2, yes, no
+     electric, 2.25, 1, 2, yes, no
+     electric, 2.29, 2, 4, yes, no
+     electric, 2.33, 2, 4, yes, no
+     electric, 2.37, 2, 4, yes, no
+     electric, 2.41, 4, 8, yes, no
+     electric, 2.45, 2, 4, yes, no
+     electric, 2.5, 11, 22, yes, no
+     electric, 2.54, 2, 4, yes, no
+     electric, 2.58, 1, 2, yes, no
+     electric, 2.62, 1, 2, yes, no
+     electric, 2.66, 3, 6, yes, no
+     electric, 2.7, 4, 8, yes, no
+     electric, 2.79, 6, 12, yes, no
+     electric, 2.83, 3, 6, yes, no
+     electric, 2.87, 2, 4, yes, no
+     electric, 2.92, 3, 6, yes, no
