@@ -220,7 +220,7 @@ function displayTable(data) {
       <td>${row.percentage}%</td>
       <td class="${row.before_brush == 'yes' ? 'yes' : 'no'}">${row.before_brush}</td>
       <td class="${row.after_brush == 'yes' ? 'yes' : 'no'}">${row.after_brush}</td>
-    <tr>
+    </tr>
 `).join('');
 
 document.getElementById('tableContainer').innerHTML = `
@@ -250,7 +250,7 @@ document.getElementById('statsContainer').innerHTML = `
   </div>
   <div class="stat">
     <p class="stat-label">Avg plaque index</p>
-    <p class= stat-value">${avgPlaque.toFixed(2)}</p>
+    <p class="stat-value">${avgPlaque.toFixed(2)}</p>
   </div>
   <div class="stat">
     <p class="stat-label">Avg frequency</p>
@@ -356,18 +356,18 @@ types.forEach((type, i) => {
   ctx.fillStyle = '#555';
   ctx.font = '13px sans-serif'
   ctx.fillText(type, x + barW / 2, padTop + chartH + 24);
-
+});
   // axises
 
   ctx.strokeStyle = '#ccc';
   ctx.lineWidth = 1;
   ctx.beginPath();
   ctx.moveTo(padLeft, padTop)
-  ctx.lineTo(padLeft + chartW, padTop + chartH); 
-  ctx.lineTo(padleft + chartW, padTop, chartH);
+  ctx.lineTo(padLeft + padTop + chartH); 
+  ctx.lineTo(padLeft + chartW, padTop, chartH);
   ctx.stroke();
 
-  // y-acis title
+  // y-axis title
   ctx.save();
   ctx.translate(16, padTop + chartH / 2); 
   ctx.rotate(-Math.PI /2);
@@ -382,13 +382,15 @@ types.forEach((type, i) => {
 ctx.fillStyle = '#333';
 ctx.font = '15px sans-serif';
 ctx.textAlign = 'center';
-ctx.fillerText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20);
+ctx.fillText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20);
 
-})
 }
+
+
 const allData = parseCSV(csvText);
 displayTable(allData);
 displayStats(allData);
+drawChart(allData);
 
 document.getElementById('typeFilter').addEventListener('change', update);
 document.getElementById('brushedFilter').addEventListener('change', update);
