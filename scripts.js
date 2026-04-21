@@ -194,7 +194,7 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
       const headers = headerLine.split(',').map(h => h.trim());
       return rows
         .filter(row => row.trim() !== '')
-        .map(row ==> {
+        .map(row => {
           const values = row.split(',').map(v => v.trim());
           return Object.fromEntries(headers.map((h, i) => [h, values[i]]));
         });
@@ -209,6 +209,5 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
       }
 
       const headers = ['toothbrush_type', 'plaque_index', 'frequency', 'percentage', 'before_brush', 'after_brush'];
-      const labels = ['Toothbrush Type', 'Plaque Index', "Frequency', 'Percentage', 'Before Brush', 'After Brush'];
-      
-        
+      const labels = ['Toothbrush Type', 'Plaque Index', 'Frequency', 'Percentage', 'Before Brush', 'After Brush'];
+    }
