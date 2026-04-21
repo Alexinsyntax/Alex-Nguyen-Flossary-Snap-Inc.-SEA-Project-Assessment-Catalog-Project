@@ -195,3 +195,22 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
      displayFilter(data);
 
      // display operations
+
+     function displayTable(data) {
+      if (data.length === 0) {
+        document.getElementById('tableContainer').innerHTML = '<p>No results found.</p>';
+        return;
+      }
+      const headers = Object.keys(data[0]);
+      const headerRow = headers.map(h => `<th>${h}</th>`).join('');
+      const rows = data.map(row =>
+        `<tr>${headers.map(h => `<td>${row[h]}</td>`).join('')}</tr>`
+      ).join('');
+
+      document.getElementById('tableContainer').innerHTML = `
+        <table>
+          <thead><tr>${headerRow}</tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        `;
+     }
