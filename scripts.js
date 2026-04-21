@@ -304,6 +304,10 @@ function drawChart(data) {
     return rows.reduce((sum, r) => sum + Number(r.plaque_index), 0) / rows.length;
   });
 
+  types.forEach((type, i) => {
+    if (avgs[i] === null) return;
+    
+  })
   //chart dimension
 
   const padTop = 40;
