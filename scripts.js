@@ -353,12 +353,15 @@ types.forEach((type, i) => {
   //bar fill
   ctx.fillStyle = colors[i];
   ctx.fillRect(x, y, barW, barH);
+  ctx.strokeStyle = borderColors[i];
+  ctx.lineWidth = 1.5;
+  ctx.strokeRect(x, y, barW, barH);
 
   //value labelled above bar
 
-  ctx.fillStyle = '#333';
+  ctx.fillStyle = '#334455';
   ctx.textAlign = 'center';
-  ctx.font = '13px sans-serif';
+  ctx.font = '12px Verdana, sans-serif';
   ctx.fillText(avgs[i].toFixed(2), x + barW / 2, y - 8);
 
   //label below bar
