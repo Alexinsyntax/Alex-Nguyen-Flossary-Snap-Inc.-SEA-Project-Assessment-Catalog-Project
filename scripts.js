@@ -283,13 +283,6 @@ function update() {
   displayStats(filtered);
 }
 
-const allData = parseCSV(csvText);
-displayTable(allData);
-displayStats(allData);
-
-document.getElementById('typeFilter').addEventListener('change', update);
-document.getElementById('brushedFilter').addEventListener('change', update);
-document.getElementById('searchBox').addEventListener('input', update);
 
 // interactive chart
 
@@ -392,3 +385,11 @@ ctx.fillerText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20)
 
 })
 }
+const allData = parseCSV(csvText);
+displayTable(allData);
+displayStats(allData);
+
+document.getElementById('typeFilter').addEventListener('change', update);
+document.getElementById('brushedFilter').addEventListener('change', update);
+document.getElementById('searchBox').addEventListener('input', update);
+
