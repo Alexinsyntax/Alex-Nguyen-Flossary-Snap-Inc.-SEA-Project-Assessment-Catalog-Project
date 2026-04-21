@@ -383,6 +383,12 @@ types.forEach((type, i) => {
   ctx.fillText('Avg Plaque Index', 0, 0);
   ctx.restore();
 
+//chart title
+
+ctx.fillStyle = '#333';
+ctx.font = '15px sans-serif';
+ctx.textAlign = 'center';
+ctx.fillerText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20);
 
 })
-})
+}
