@@ -313,5 +313,25 @@ function drawChart(data) {
   //chart dimension
 
   const padTop = 40;
+  const padBottom = 60;
+  const padLeft = 60;
+  const padRight = 20; 
+  const chartW = canvas.width - padLeft - padRight; 
+  const chartH = canvas.height - padTop - padBottom;
+  
+  const maxVal = 3;
+  const barW = chartW / types.length * 0.5;
+  const colors = ['#6BAEFF', '#0ECCB3', '#FFB5FC']; 
 
+// gridlines, y axis label
+
+ctx.strokeStyle = '#e0e0e0';
+ctx.fillStyle = '#888';
+ctx.font = '12px sans-serif';
+ctx.textAlign = 'right';
+const ticks = 6;
+for (let i = 0; i <= ticks; i++) {
+  const val = (maxVal / ticks) * i;
+  const y = padTop + chartH - (val / maxVal) * chartH;
+}
 })
