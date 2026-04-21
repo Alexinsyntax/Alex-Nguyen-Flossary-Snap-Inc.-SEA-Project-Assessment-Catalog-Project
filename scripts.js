@@ -215,7 +215,7 @@ function displayTable(data) {
   const rows = data.map(row => `
     <tr>
       <td>${row.toothbrush_type}</td>
-      <td>${row.plaque_index}}</td>
+      <td>${row.plaque_index}</td>
       <td>${row.frequency}</td>
       <td>${row.percentage}%</td>
       <td class="${row.before_brush == 'yes' ? 'yes' : 'no'}>${row.before_brush}</td>
@@ -230,7 +230,7 @@ document.getElementById('tableContainer').innerHTML = `
     <tbody>${rows}</tbody>
   </table>
 `;
-    }
+}
 
 const allData = parseCSV(csvText);
 displayTable(allData);
