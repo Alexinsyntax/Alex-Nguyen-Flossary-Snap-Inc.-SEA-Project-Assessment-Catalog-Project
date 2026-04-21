@@ -281,6 +281,7 @@ function update() {
   const filtered = getFiltered();
   displayTable(filtered);
   displayStats(filtered);
+  drawChart(filtered);
 }
 
 
