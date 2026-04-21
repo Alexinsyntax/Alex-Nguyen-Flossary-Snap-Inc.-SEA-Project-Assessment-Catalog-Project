@@ -217,10 +217,6 @@ function showCards(data) {
 
   }
 
-
-  
-  
-
      // display table
 
 function displayTable(data) {
