@@ -297,11 +297,13 @@ function drawChart(data) {
   const canvas = document.getElementById('myChart');
   const ctx = canvas.getContext('2d');
 
-  canvas.width = 800;
-  canvas.height = 600;
+  canvas.width = 860;
+  canvas.height = 400;
 
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-
+  ctx.fillStyle = 'white';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  
   // calc avg plaque via brush type
   const types = ['manual', 'electric', 'ultrasonic'];
   const avgs = types.map(type => {
