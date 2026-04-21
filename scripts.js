@@ -188,7 +188,7 @@ function showCards(data) {
 
     const badge = card.querySelector('card-badge');
     if (row.before_brush === 'yes') {
-      badge.textContent - 'Before Brush';
+      badge.textContent = 'Before Brush';
       badge.className = 'card-badge badge-before';
     } else {
       badge.textContent = 'After Brush';
