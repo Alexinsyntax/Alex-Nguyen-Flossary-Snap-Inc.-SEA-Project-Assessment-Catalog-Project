@@ -102,6 +102,8 @@ fetch('toothbrush_types.csv')
   .then(text => {
     const data = parseCSV(text);
     console.log(data); 
+    console.log(data.length);
+    displayTable(data);
   });
 
 function displayTable(data) {
