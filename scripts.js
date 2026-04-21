@@ -329,9 +329,9 @@ function drawChart(data) {
 
 // gridlines, y axis label
 
-ctx.strokeStyle = '#e0e0e0';
-ctx.fillStyle = '#888';
-ctx.font = '12px sans-serif';
+ctx.strokeStyle = '#d8eaf8';
+ctx.fillStyle = '#9ab8cc';
+ctx.font = '12px Verdana, sans-serif';
 ctx.textAlign = 'right';
 const ticks = 6;
 for (let i = 0; i <= ticks; i++) {
