@@ -302,4 +302,16 @@ function drawChart(data) {
 
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
+  // calc avg plaque via brush type
+  const types = ['manual', 'electric', 'ultrasonic'];
+  const avgs = types.map(type => {
+    const rows = data.filter(r => r.toothbrush_type ===type);
+    if (rows.length ===0) return 0;
+    return rows.reduce((sum, r) => sum + Number(r.plaque_index), 0) / rows.length;
+  });
+
+  //chart dimension
+
+  const padTop = 40;
+
 })
