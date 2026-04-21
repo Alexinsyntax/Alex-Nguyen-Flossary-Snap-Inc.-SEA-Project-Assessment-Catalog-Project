@@ -103,3 +103,5 @@ fetch('toothbrush_types.csv')
     const data = parseCSV(text);
     console.log(data); 
   });
+
+  function displayTable()
