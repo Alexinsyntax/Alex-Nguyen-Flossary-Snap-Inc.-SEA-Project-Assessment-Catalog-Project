@@ -245,8 +245,25 @@ const minPlaque = Math.min(...data.map(r => Number(r.plaque_index)));
 
 document.getElementById('statsContainer').innerHTML = `
   <div class="stat">
-    `
+    <p class="stat-label">Rows</p>
+    <p class="stat-value">${data.length}</p>
+  </div>
+  <div class="stat">
+    <p class="stat-label">Avg plaque index</p>
+    <p class= stat-value">${avgPlaque.toFixed(2)}</p>
+  </div>
+  <div class="stat">
+    <p class="stat-label">Avg frequency</p>
+    <p class="stat-value">${avgFreq.toFixed(1)}</p>
+  </div>
+  <div class="stat">
+    <p class="stat-label">Plaque range</p>
+    <p class="stat-value">${minPlaque} - ${maxPlaque}</p>
+  </div>
+
+`;
 
 }
 const allData = parseCSV(csvText);
 displayTable(allData);
+displayStats(allData);
