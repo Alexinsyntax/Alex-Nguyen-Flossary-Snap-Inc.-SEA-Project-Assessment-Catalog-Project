@@ -340,4 +340,16 @@ for (let i = 0; i <= ticks; i++) {
   ctx.fillText(val.toFixed(1), padLeft - 8, y + 4)
 }
 
+// bars
+types.forEach((type, i) => {
+  const barH = (avgs[i] / maxVal) * chartH;
+  const x = padLeft + (chartW / types.length) * i + (chartW / types.length - barW) / 2; 
+  const y = padTop + chartH - barH;
+
+  //bar fill
+  ctx.fillStyle = colors[i];
+  ctx.fillRect(x, y, barW, barH);
+
+  
+})
 })
