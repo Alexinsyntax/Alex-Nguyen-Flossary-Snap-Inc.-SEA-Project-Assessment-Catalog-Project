@@ -155,7 +155,7 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
      electric, 0.79, 6, 12, no, yes
      electric, 0.83, 5, 10, no, yes
      electric, 0.87, 6, 12, no, yes
-     eletric, 0.91, 2, 4, no, yes
+     electric, 0.91, 2, 4, no, yes
      electric, 0.95, 1, 2, no, yes
      electric, 0.97, 1, 2, no, yes
      electric, 1, 1, 2, no, yes
@@ -214,9 +214,9 @@ function displayTable(data) {
   const headerRow = labels.map(l => `<th>${l}</th>`).join('');
   const rows = data.map(row => `
     <tr>
-     <td>${row.toothbrush_type}</td>
-      <td>${row.plaque.index}}</td>
-     <td>${row.frequency}</td>
+      <td>${row.toothbrush_type}</td>
+      <td>${row.plaque_index}}</td>
+      <td>${row.frequency}</td>
       <td>${row.percentage}%</td>
       <td class="${row.before_brush == 'yes' ? 'yes' : 'no'}>${row.before_brush}</td>
       <td class=${row.after_brush == 'yes' ? 'yes' : 'no'}">${row.after_brush}</td>
