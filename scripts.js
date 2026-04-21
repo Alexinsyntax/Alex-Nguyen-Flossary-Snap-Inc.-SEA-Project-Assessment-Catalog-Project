@@ -189,16 +189,16 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
      ultrasonic, 0.91, 1, 2, no, yes
      ultrasonic, 0.95, 1, 2, no, yes`;
 
-    function parseCSV(text) {
-      const [headerLine, ...rows] = text.trim().split(/\r?\n/);
-      const headers = headerLine.split(',').map(h => h.trim());
-      return rows
-        .filter(row => row.trim() !== '')
-        .map(row => {
-          const values = row.split(',').map(v => v.trim());
-          return Object.fromEntries(headers.map((h, i) => [h, values[i]]));
-        });
-    }
+function parseCSV(text) {
+  const [headerLine, ...rows] = text.trim().split(/\r?\n/);
+  const headers = headerLine.split(',').map(h => h.trim());
+  return rows
+    .filter(row => row.trim() !== '')
+    .map(row => {
+      const values = row.split(',').map(v => v.trim());
+      return Object.fromEntries(headers.map((h, i) => [h, values[i]]));
+    });
+}
 
      // display table
 
