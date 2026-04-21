@@ -286,3 +286,7 @@ function update() {
 const allData = parseCSV(csvText);
 displayTable(allData);
 displayStats(allData);
+
+document.getElementById('typeFilter').addEventListener('change', update);
+document.getElementById('brushedFilter').addEventListener('change', update);
+document.getElementById('searchBox').addEventListener('input', update);
