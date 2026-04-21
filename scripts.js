@@ -104,4 +104,14 @@ fetch('toothbrush_types.csv')
     console.log(data); 
   });
 
+function displayTable(data) {
+  const headers = Object.keys(data[0]);
+
+  const headerRow = headers.map(h => `<th>${h}</th>`).join('');
+  const rows = data.map(row =>
+    `<tr>${headers.map(h => `<td>${row[h]}</td>`).join('')}</tr>`
+  ).join('');
+}
+
+
   
