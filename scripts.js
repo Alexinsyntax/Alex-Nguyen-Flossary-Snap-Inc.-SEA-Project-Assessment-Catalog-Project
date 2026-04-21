@@ -194,7 +194,16 @@ function showCards(data) {
       badge.textContent = 'After Brush';
       badge.className = 'card-badge badge-after';
     }
-
+// my custom drawn images :D
+  const cardImage = card.querySelector('img');
+  if (row.toothbrush_type === 'manual') {
+    cardImage.src = 'assets/manualbrush.JPG';
+  } else if (row.toothbrush_type === 'electric') {
+    cardImage.src = 'assets/electricbrush.JPG';
+  } else if (row.toothbrush_type === 'ultrasonic') {
+    cardImage.src = 'assets/ultrasonicbrush.JPG';
+  }
+  cardImage.alt = row.toothbrush_type + ' toothbrush';
 
     const items = card.querySelectorAll('li');
     items[0].textContent = 'Plaque Index: ' + row.plaque_index;
@@ -205,21 +214,12 @@ function showCards(data) {
     
     cardContainer.appendChild(card);
   });
-// my custom drawn images :D
-  const cardImage = card.querySeleector('img');
-  if (row.toothbrush_type === 'manual') {
-    cardImage.src = 'assets/manualbrush.JPG';
-  } else if (row.toothbrush_type === 'electric') {
-    cardImage.src = 'assets/electricbrush.JPG';
-  } else if (row.toothbrush_type === 'ultrasonic') {
-    cardImage.src = 'assets/ultrasonicbrush.JPG';
+
   }
-  cardImage.alt = row.toothbrush_type + ' toothbrush';
-  }
-}
+
 
   
-  }
+  
 
      // display table
 
