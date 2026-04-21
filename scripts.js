@@ -359,6 +359,14 @@ types.forEach((type, i) => {
 });
 // axises
 
+// add this after the bars forEach
+ctx.strokeStyle = '#ccc';
+ctx.lineWidth   = 1;
+ctx.beginPath();
+ctx.moveTo(padLeft, padTop);
+ctx.lineTo(padLeft, padTop + chartH);
+ctx.lineTo(padLeft + chartW, padTop + chartH);
+ctx.stroke();
 
   // y-axis title
   ctx.save();
