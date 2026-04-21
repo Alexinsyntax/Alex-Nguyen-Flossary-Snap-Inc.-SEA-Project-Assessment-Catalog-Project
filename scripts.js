@@ -265,9 +265,9 @@ document.getElementById('statsContainer').innerHTML = `
 }
 
 function getFiltered() {
-  const type = document.getElementById('typeFilter').value.trim;
-  const brushed = document.getElementById('brushedFilter').value.trim;
-  const query = document.getElementById('searchBox').value.toLowerCase.trim();
+  const type = document.getElementById('typeFilter').value.trim();
+  const brushed = document.getElementById('brushedFilter').value.trim();
+  const query = document.getElementById('searchBox').value.toLowerCase().trim();
 
   return allData.filter(row => {
     const matchType    = !type    || row.toothbrush_type === type;
@@ -299,15 +299,11 @@ function drawChart(data) {
   // calc avg plaque via brush type
   const types = ['manual', 'electric', 'ultrasonic'];
   const avgs = types.map(type => {
-    const rows = data.filter(r => r.toothbrush_type ===type);
-    if (rows.length ===0) return 0;
+    const rows = data.filter(r => r.toothbrush_type === type);
+    if (rows.length === 0) return 0;
     return rows.reduce((sum, r) => sum + Number(r.plaque_index), 0) / rows.length;
   });
 
-  types.forEach((type, i) => {
-    if (avgs[i] === null) return;
-
-  })
   //chart dimension
 
   const padTop = 40;
@@ -363,7 +359,6 @@ types.forEach((type, i) => {
 });
 // axises
 
-g
 
   // y-axis title
   ctx.save();
