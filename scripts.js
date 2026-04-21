@@ -238,6 +238,15 @@ function displayStats(data) {
     return;
   }
 
+const avgPlaque = data.reduce((sum, r) => sum + Number(r.plaque_index), 0) /data.length;
+const avgFreq = data. reduce((sum,r) => sum + Number(r.frequency), 0) / data.length;
+const maxPlaque = Math.max(...data.map(r => Number(r.plaque_index)));
+const minPlaque = Math.min(...data.map(r => Number(r.plaque_index)));
+
+document.getElementById('statsContainer').innerHTML = `
+  <div class="stat">
+    `
+
 }
 const allData = parseCSV(csvText);
 displayTable(allData);
