@@ -216,13 +216,11 @@ function displayTable(data) {
     return;
   }
 
-  const headers = ['toothbrush_type', 'plaque_index', 'frequency', 'percentage', 'before_brush', 'after_brush'];
   const labels = ['Toothbrush Type', 'Plaque Index', 'Frequency', 'Percentage', 'Before Brush', 'After Brush'];
-
   const headerRow = labels.map(l => `<th>${l}</th>`).join('');
   const rows = data.map(row => `
     <tr>
-      <td>${row.toothbrush_type}</td>
+      <td style="text-transform:capitalize">${row.toothbrush_type}</td>
       <td>${row.plaque_index}</td>
       <td>${row.frequency}</td>
       <td>${row.percentage}%</td>
