@@ -303,7 +303,7 @@ function drawChart(data) {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   ctx.fillStyle = 'white';
   ctx.fillRect(0, 0, canvas.width, canvas.height);
-  
+
   // calc avg plaque via brush type
   const types = ['manual', 'electric', 'ultrasonic'];
   const avgs = types.map(type => {
@@ -312,7 +312,10 @@ function drawChart(data) {
     return rows.reduce((sum, r) => sum + Number(r.plaque_index), 0) / rows.length;
   });
 
-  //chart dimension
+  //chart colors, dimension
+
+  const colors       = ['#a8d4f5', '#f4b8d4', '#b8e8d4'];
+  const borderColors = ['#5aa0d0', '#d46090', '#40a880'];
 
   const padTop = 40;
   const padBottom = 60;
@@ -322,8 +325,7 @@ function drawChart(data) {
   const chartH = canvas.height - padTop - padBottom;
   
   const maxVal = 3;
-  const barW = chartW / types.length * 0.5;
-  const colors = ['#6BAEFF', '#0ECCB3', '#FFB5FC']; 
+  const barW = chartW / types.length * 0.5; 
 
 // gridlines, y axis label
 
