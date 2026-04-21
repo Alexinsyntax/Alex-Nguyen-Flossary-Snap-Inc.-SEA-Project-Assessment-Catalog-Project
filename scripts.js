@@ -350,6 +350,19 @@ types.forEach((type, i) => {
   ctx.fillStyle = colors[i];
   ctx.fillRect(x, y, barW, barH);
 
-  
+  //value labelled above bar
+
+  ctx.fillStyle = '#333';
+  ctx.textAlign = 'center';
+  ctx.font = '13px sans-serif';
+  ctx.fillText(avgs[i].toFixed(2), x + barW / 2, y - 8);
+
+  //label below bar
+
+  ctx.fillStyle = '#555';
+  ctx.font = '13px sans-serif'
+  ctx.fillText(type, x + barW / 2, padTop + chartH + 24);
+
+
 })
 })
