@@ -231,3 +231,6 @@ const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_br
     </table>
     `;
     }
+
+const allData = parseCSV(csvText);
+displayTable(allData);
