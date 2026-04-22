@@ -288,3 +288,110 @@ button:hover {
 .footer-link:hover {
   background: #d45a80;
 }
+
+/** style css for nav bar **/
+
+/* navbar links */
+.navbar {
+  display: flex;
+  gap: 4px;
+  padding: 0 20px;
+  background: #d4eaff;
+  border-bottom: 1px solid #b8d8f5;
+  align-items: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  padding: 12px 14px;
+  font-size: 12px;
+  color: #1a5a9a;
+  text-decoration: none;
+  font-family: Verdana, sans-serif;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.navbar a:hover {
+  color: #d45a80;
+  border-bottom: 3px solid #f4b8d4;
+}
+
+/* conclusions nav button */
+.nav-btn {
+  margin-left: auto;
+  background: #f4b8d4;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #7a2a4a;
+  font-size: 12px;
+  font-family: Verdana, sans-serif;
+  cursor: pointer;
+  height: 30px;
+  transition: background 0.2s ease;
+}
+
+.nav-btn:hover {
+  background: #e896b8;
+}
+
+/* conclusions popup box */
+.conclusions-box {
+  display: none;
+  background: white;
+  border: 1px solid #cce0f5;
+  border-left: 4px solid #a8d4f5;
+  border-radius: 10px;
+  margin: 16px 20px;
+  padding: 20px 24px;
+  animation: fadeIn 0.2s ease;
+}
+
+.conclusions-box.visible {
+  display: block;
+}
+
+.conclusions-content h3 {
+  font-size: 16px;
+  color: #1a5a9a;
+  margin-bottom: 12px;
+  font-family: Helvetica, sans-serif;
+}
+
+.conclusions-content p {
+  font-size: 13px;
+  color: #445566;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.close-btn {
+  background: none;
+  border: 1px solid #cce0f5;
+  padding: 6px 16px;
+  border-radius: 20px;
+  color: #7aaac8;
+  font-size: 12px;
+  font-family: Verdana, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #f0f7ff;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
