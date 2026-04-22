@@ -13,6 +13,27 @@ html, body {
   border-bottom: 1px solid #8ec4ef;
 }
 
+.sub-header {
+  background: white;
+  padding: 20px;
+  border-bottom: 1px solid #cce0f5;
+  text-align: center;
+}
+
+.sub-header h2 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #1a5a9a;
+  margin: 0;
+}
+
+.sub-header h3 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #3f9efd;
+  margin: 0;
+}
+
 .title {
   font-size: 6em;
   font-family: Helvetica, sans-serif;
