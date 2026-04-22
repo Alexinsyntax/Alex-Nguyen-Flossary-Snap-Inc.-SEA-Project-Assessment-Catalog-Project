@@ -232,7 +232,7 @@ document.getElementById('statsContainer').innerHTML = `
 
 `;
 }
-// Filter
+// FILTER
 function getFiltered() {
   const type = document.getElementById('typeFilter').value.trim();
   const brushed = document.getElementById('brushedFilter').value.trim();
