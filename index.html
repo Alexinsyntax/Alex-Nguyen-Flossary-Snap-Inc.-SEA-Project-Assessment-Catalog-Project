@@ -13,6 +13,28 @@
       <h2>Differences in Toothbrush Types</h2>
       <h3> Play around with the study results catalog to make your own conclusions</h4>
     </div>
+
+  <nav class="navbar">
+    <a href="#cards">Cards</a>
+    <a href="#table">Table</a>
+    <a href="#chart">Chart</a>
+    <a href="https://www.researchgate.net/publication/329318743_A_single_brushing_study_to_compare_plaque_removal_efficacy_of_a_manual_toothbrush_an_electric_toothbrush_and_an_ultrasonic_toothbrush" target="_blank">Research Paper</a>
+    <button class="nav-btn" onclick="toggleConclusions()">My Conclusions</button>
+  </nav>
+
+
+  <div class="conclusions-box" id="conclusionsBox">
+    <div class="conclusions-content">
+      <h3>My conclusions</h3>
+      <p>
+      Write your conclusions and thoughts here. For example: Based on the data,
+      ultrasonic toothbrushes appear to reduce plaque index more effectively
+      than manual or electric toothbrushes after a single brushing session.
+      </p>
+      <button class="close-btn" onclick="toggleConclusions()">Close</button>
+    </div>
+  </div>
+
     <div id="controls">
       <input type="text" id="searchBox" placeholder="Search...">
       <select id="typeFilter">
@@ -55,7 +77,7 @@
     <canvas id="myChart"></canvas>
 
     <div class="footer">
-  <a href="https://www.researchgate.net/publication/329318743_A_single_brushing_study_to_compare_plaque_removal_efficacy_of_a_manual_toothbrush_an_electric_toothbrush_and_an_ultrasonic_toothbrush" target="_blank" class="footer-link">View Research Paper (Data)</a>
+      <a href="https://www.researchgate.net/publication/329318743_A_single_brushing_study_to_compare_plaque_removal_efficacy_of_a_manual_toothbrush_an_electric_toothbrush_and_an_ultrasonic_toothbrush" target="_blank" class="footer-link">View Research Paper (Data)</a>
     </div>
 
     <script type="text/javascript" src="scripts.js"></script>
