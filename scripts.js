@@ -23,52 +23,6 @@
  *
  */
 
-
-
-
-/*
-  for (let i = 0; i < titles.length; i++) {
-    let title = titles[i];
-
-    
-/
-    const nextCard = templateCard.cloneNode(true); // Copy the template card
-    editCardContent(nextCard, title, imageURL); // Edit title and image
-    cardContainer.appendChild(nextCard); // Add new card to the container
-  }
-}
-
-function editCardContent(card, newTitle, newImageURL) {
-  card.style.display = "block";
-
-  const cardHeader = card.querySelector("h2");
-  cardHeader.textContent = newTitle;
-
-  const cardImage = card.querySelector("img");
-  cardImage.src = newImageURL;
-  cardImage.alt = newTitle + " Poster";
-
-  // You can use console.log to help you debug!
-  // View the output by right clicking on your website,
-  // select "Inspect", then click on the "Console" tab
-  console.log("new card:", newTitle, "- html: ", card);
-}
-
-// This calls the addCards() function when the page is first loaded
-document.addEventListener("DOMContentLoaded", showCards);
-
-function quoteAlert() {
-  console.log("Button Clicked!");
-  alert(
-    "I guess I can kiss heaven goodbye, because it got to be a sin to look this good!",
-  );
-}
-
-function removeLastCard() {
-  titles.pop(); // Remove last item in titles array
-  showCards(); // Call showCards again to refresh
-}
-*/
 // CSV directly into my js
 
 const csvText = `toothbrush_type, plaque_index, frequency, percentage, before_brush, after_brush
@@ -278,7 +232,7 @@ document.getElementById('statsContainer').innerHTML = `
 
 `;
 }
-
+// Filter
 function getFiltered() {
   const type = document.getElementById('typeFilter').value.trim();
   const brushed = document.getElementById('brushedFilter').value.trim();
@@ -293,7 +247,7 @@ function getFiltered() {
 }
 
 
-// interactive chart
+// Interactive chart
 
 function drawChart(data) {
   const canvas = document.getElementById('myChart');
@@ -306,7 +260,7 @@ function drawChart(data) {
   ctx.fillStyle = 'white';
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-  // calc avg plaque via brush type
+  // CALC avg plaque via brush type 
   const types = ['manual', 'electric', 'ultrasonic'];
   const avgs = types.map(type => {
     const rows = data.filter(r => r.toothbrush_type === type);
@@ -408,7 +362,7 @@ function toggleConclusions() {
   const box = document.getElementById('conclusionsBox');
   box.classList.toggle('visible');
 }
-
+// update
 function update() {
   const filtered = getFiltered();
   showCards(filtered);
