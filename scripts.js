@@ -260,7 +260,7 @@ function drawChart(data) {
   ctx.fillStyle = 'white';
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-  // CALC avg plaque via brush type 
+  // CALC avg plaque via brush type
   const types = ['manual', 'electric', 'ultrasonic'];
   const avgs = types.map(type => {
     const rows = data.filter(r => r.toothbrush_type === type);
