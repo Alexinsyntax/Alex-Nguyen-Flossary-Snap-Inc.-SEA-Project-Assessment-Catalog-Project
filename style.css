@@ -272,3 +272,19 @@ button {
 button:hover {
   background: #d45a80;
 }
+
+.footer-link {
+  background: #e8789a;
+  color: white;
+  text-decoration: none;
+  padding: 0 20px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 10px;
+  font-size: 15px;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  background: #d45a80;
+}
