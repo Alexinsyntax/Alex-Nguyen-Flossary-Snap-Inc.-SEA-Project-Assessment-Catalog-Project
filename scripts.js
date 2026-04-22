@@ -402,6 +402,13 @@ ctx.fillText('Average Plaque Index by Toothbrush Type:', canvas.width / 2, 20);
 
 }
 
+//conclusions nav bar
+
+function toggleConclusions() {
+  const box = document.getElementById('conclusionsBox');
+  box.classList.toggle('visible');
+}
+
 function update() {
   const filtered = getFiltered();
   showCards(filtered);
