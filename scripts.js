@@ -237,15 +237,19 @@ function getFiltered() {
   const type = document.getElementById('typeFilter').value.trim();
   const brushed = document.getElementById('brushedFilter').value.trim();
   const query = document.getElementById('searchBox').value.toLowerCase().trim();
+  //added reverseSearch value variable
+  const reverseSearch = document.getElementById('reverseSearch').value.toLowerCase().trim();
 
   return allData.filter(row => {
     const matchType    = !type    || row.toothbrush_type === type;
     const matchBrushed = !brushed || row.before_brush    === brushed;
     const matchSearch  = !query   || Object.values(row).some(v => v.toLowerCase().includes(query));
-  return matchType && matchBrushed && matchSearch;
+    //added matchReverse for everything not included in search
+    const matchReverse = !reverseSearch || !Object.values(row).some(v => v.toLowerCase().includes(reverseSearch));
+    //included matchReverse in return
+  return matchType && matchBrushed && matchSearch && matchReverse;
   });
 }
-
 
 // Interactive chart
 
@@ -380,3 +384,5 @@ drawChart(allData);
 document.getElementById('typeFilter').addEventListener('change', update);
 document.getElementById('brushedFilter').addEventListener('change', update);
 document.getElementById('searchBox').addEventListener('input', update);
+//added reverseSearch event listener
+document.getElementById('reverseSearch').addEventListener('input', update);
